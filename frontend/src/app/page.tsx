@@ -13,7 +13,7 @@ export default function Home() {
   }, []);
 
   return (
-    <main className="min-h-screen bg-gray-950 text-white selection:bg-blue-500/30 font-sans pb-16">
+    <main className="min-h-[100dvh] flex flex-col bg-gray-950 text-white selection:bg-blue-500/30 font-sans">
       <nav className="border-b border-gray-800 bg-gray-900/50 backdrop-blur-lg sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           <div className="flex items-center gap-2">
@@ -31,11 +31,11 @@ export default function Home() {
         </div>
       </nav>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+      <div className="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 md:py-8 flex flex-col">
          <ChatRoom />
       </div>
       
-      <footer className="fixed bottom-0 w-full py-4 text-center text-gray-500 text-xs border-t border-gray-900 bg-gray-950/80 backdrop-blur-sm z-50">
+      <footer className="w-full py-4 text-center text-gray-500 text-xs border-t border-gray-900 bg-gray-950 mt-auto">
         Remember to be kind to strangers.
       </footer>
     </main>

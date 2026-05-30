@@ -47,7 +47,7 @@ export default function ChatRoom() {
   }
 
   return (
-    <div className="flex flex-col md:flex-row h-[80vh] w-full max-w-6xl mx-auto gap-4 bg-gray-900 rounded-2xl overflow-hidden border border-gray-800 shadow-2xl">
+    <div className="flex flex-col md:flex-row flex-1 h-full min-h-[400px] w-full max-w-6xl mx-auto gap-4 bg-gray-900 rounded-2xl overflow-hidden border border-gray-800 shadow-2xl">
       {/* Video Section */}
       <div className="flex-1 flex flex-col relative bg-black">
         {/* Remote Video */}
@@ -99,7 +99,7 @@ export default function ChatRoom() {
       </div>
 
       {/* Chat Section */}
-      <div className="w-full md:w-80 lg:w-96 flex flex-col bg-gray-950 border-t md:border-t-0 md:border-l border-gray-800 h-[40vh] md:h-auto">
+      <div className="w-full md:w-80 lg:w-96 flex flex-col bg-gray-950 border-t md:border-t-0 md:border-l border-gray-800 flex-1 md:flex-none min-h-[200px] md:min-h-0 md:h-auto">
         <div className="p-4 border-b border-gray-800 bg-gray-900 flex justify-between items-center">
            <h3 className="font-semibold text-gray-200">Live Chat</h3>
            <span className="flex h-3 w-3 relative">
